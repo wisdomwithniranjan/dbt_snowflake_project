@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: first_project          # Logical name you'll use in {{ source() }}
+    database: SNOWFLAKE_SAMPLE_DATA             # Optional: defaults to your target database if omitted
+    schema: TPCH_SF1               # Optional: defaults to the source's 'name' if omitted
+    description: "Raw data ingested from Snowflake"
+
+    tables:
+      - name: CUSTOMER            # Actual table name in your warehouse
+      - name: NATION
